@@ -24,7 +24,7 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.isaiasgerard9999.FILAS"
+      "package": "com.fundacionfilas.FILAS"
     },
     "web": {
       "favicon": "./assets/Logo Adaptable.png"
@@ -33,11 +33,6 @@
       "expo-status-bar",
       "expo-font",
       "expo-video"
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "ac8657d1-9f2c-49d2-bc64-6c04a80478cf"
-      }
-    }
+    ]
   }
 }
