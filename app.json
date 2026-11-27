@@ -33,6 +33,12 @@
       "expo-status-bar",
       "expo-font",
       "expo-video"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "af7d2347-b18b-42f6-a629-4a6909801ef3"
+      }
+    },
+    "owner": "fundacionfilas"
   }
 }
